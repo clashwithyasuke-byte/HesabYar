@@ -32,7 +32,7 @@ jobs:
 
       - name: Extract HesabYar source
         run: |
-          unzip -q hesabyar-0.1.1-alpha-github-ready.zip -d extracted
+          unzip -q hesabyar-0.1.1-alpha-github-ready-1.zip -d extracted
           test -f extracted/HesabYar/settings.gradle.kts
 
       - name: Set up Gradle 8.7
